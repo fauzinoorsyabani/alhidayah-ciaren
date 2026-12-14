@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-Hidayah Ciaren — Alur Kurikulum &amp; Ekosistem Pendidikan</title>
+  <style>
+    :root {
+      --paper: #030906;
+      --paper-2: #07140e;
+      --ink: #f3f7f4;
+      --muted: #9eb5a8;
+      --hairline: rgba(212, 175, 55, 0.28);
+      --accent: #10b981;
+      --gold: #d4af37;
+      --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+      --font-serif: "Instrument Serif", Georgia, serif;
+      --font-mono: "JetBrains Mono", Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      padding: 40px 24px;
+      line-height: 1.5;
+    }
+
+    .frame {
+      max-width: 1120px;
+      margin: 0 auto;
+      border: 1px solid var(--hairline);
+      border-radius: 8px;
+      padding: 36px;
+      background: var(--paper-2);
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 28px;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    .back-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid var(--hairline);
+      padding: 8px 14px;
+      border-radius: 6px;
+    }
+    .back-link:hover { border-color: var(--gold); }
+
+    .svg-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .ledger {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--hairline);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .ledger strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--gold);
+      margin-bottom: 4px;
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <header class="topbar">
+      <div>
+        <div class="kicker">DIAGRAM ARSITEKTUR KURIKULUM · 4PX GRID · 1PX HAIRLINES</div>
+        <h1>Jalur Pendidikan Santri — Al-Hidayah Ciaren</h1>
+      </div>
+      <a class="back-link" href="/">← Kembali ke Beranda</a>
+    </header>
+
+    <div class="svg-wrap">
+      <svg
+        viewBox="0 0 1040 520"
+        role="img"
+        aria-labelledby="ah-diag-title ah-diag-desc"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title id="ah-diag-title">Alur Pendidikan Santri Islamic School Al-Hidayah Ciaren</title>
+        <desc id="ah-diag-desc">Diagram alur berjenjang dari PAUD dan TKQ menuju TPQ, Munaqosah, MDTA/MDTU, hingga Kafilah FASI XIII 2027 dengan dukungan Pengajian Gappuci dan DKM.</desc>
+
+        <defs>
+          <marker id="ah-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 8 5 L 0 9 z" fill="#D4AF37" />
+          </marker>
+          <marker id="ah-arrow-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 8 5 L 0 9 z" fill="#10B981" />
+          </marker>
+        </defs>
+
+        <!-- Dashed Trust/Community Boundary -->
+        <rect x="24" y="24" width="992" height="340" rx="8" fill="none" stroke="rgba(212,175,55,0.22)" stroke-width="1" stroke-dasharray="6 6" />
+        <text x="40" y="48" fill="#9eb5a8" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.2">
+          LINGKUNGAN PENDIDIKAN QUR'ANI · KP. CIAREN, KEC. CIAWI
+        </text>
+
+        <!-- Node 1: PAUD & TKQ -->
+        <rect x="48" y="88" width="208" height="128" rx="8" fill="#040d09" stroke="rgba(212,175,55,0.35)" stroke-width="1" />
+        <text x="64" y="114" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11">01 // USIA 4–6 TH</text>
+        <text x="64" y="142" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">PAUD &amp; TKQ</text>
+        <text x="64" y="168" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Iqra 1–3 · Doa Harian</text>
+        <text x="64" y="188" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">25+ Santri Baru (TA 2026)</text>
+
+        <!-- Arrow 1 -> 2 -->
+        <line x1="256" y1="152" x2="296" y2="152" stroke="#D4AF37" stroke-width="1.2" marker-end="url(#ah-arrow)" />
+
+        <!-- Node 2: TPQ A & B -->
+        <rect x="304" y="88" width="208" height="128" rx="8" fill="#040d09" stroke="rgba(212,175,55,0.35)" stroke-width="1" />
+        <text x="320" y="114" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11">02 // USIA 7–10 TH</text>
+        <text x="320" y="142" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">TPQ Kelas A &amp; B</text>
+        <text x="320" y="168" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Iqra 3–6 → Juz 1–21+</text>
+        <text x="320" y="188" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Tajwid &amp; Nadom Aqidah</text>
+
+        <!-- Arrow 2 -> 3 (Focal Munaqosah) -->
+        <line x1="512" y1="152" x2="552" y2="152" stroke="#10B981" stroke-width="1.4" marker-end="url(#ah-arrow-em)" />
+
+        <!-- Node 3: Munaqosah (Focal Node 1) -->
+        <rect x="560" y="88" width="188" height="128" rx="8" fill="rgba(16,185,129,0.12)" stroke="#10B981" stroke-width="1.4" />
+        <text x="576" y="114" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="11">EVALUASI RESMI</text>
+        <text x="576" y="142" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">Munaqosah</text>
+        <text x="576" y="168" fill="#d1fae5" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Uji Bacaan &amp; Hafalan</text>
+        <text x="576" y="188" fill="#d1fae5" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Al-Hidayah Ciaren</text>
+
+        <!-- Arrow 3 -> 4 -->
+        <line x1="748" y1="152" x2="788" y2="152" stroke="#D4AF37" stroke-width="1.2" marker-end="url(#ah-arrow)" />
+
+        <!-- Node 4: MDTA / MDTU -->
+        <rect x="796" y="88" width="196" height="128" rx="8" fill="#040d09" stroke="rgba(212,175,55,0.35)" stroke-width="1" />
+        <text x="812" y="114" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11">03 // KELAS 1–6</text>
+        <text x="812" y="142" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">MDTA / MDTU</text>
+        <text x="812" y="168" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Fiqih · Nadom Wudhu</text>
+        <text x="812" y="188" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Wisuda Kelas 6</text>
+
+        <!-- Vertical connector to FASI XIII 2027 -->
+        <line x1="654" y1="216" x2="654" y2="256" stroke="#D4AF37" stroke-width="1.2" marker-end="url(#ah-arrow)" />
+        <line x1="894" y1="216" x2="894" y2="300" stroke="rgba(212,175,55,0.45)" stroke-width="1" />
+        <line x1="894" y1="300" x2="788" y2="300" stroke="rgba(212,175,55,0.45)" stroke-width="1" marker-end="url(#ah-arrow)" />
+
+        <!-- Node 5: FASI XIII 2027 (Focal Node 2) -->
+        <rect x="444" y="264" width="336" height="76" rx="8" fill="rgba(212,175,55,0.12)" stroke="#D4AF37" stroke-width="1.4" />
+        <text x="464" y="292" fill="#f5d061" font-family="JetBrains Mono, monospace" font-size="11">PRESTASI &amp; SYIAR · 2026–2027</text>
+        <text x="464" y="318" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700">Kafilah FASI XIII · Ceramah &amp; Hafalan TKA</text>
+
+        <!-- Community Support Layer below dashed boundary -->
+        <rect x="24" y="392" width="484" height="100" rx="8" fill="#040d09" stroke="rgba(212,175,55,0.28)" stroke-width="1" />
+        <text x="44" y="422" fill="#D4AF37" font-family="JetBrains Mono, monospace" font-size="11">SINERGI MASYARAKAT</text>
+        <text x="44" y="448" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Pengajian Gabungan (Gappuci) &amp; DKM</text>
+        <text x="44" y="472" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Komite Madrasah · RW/RT Kp. Ciaren · Wali Murid</text>
+
+        <rect x="532" y="392" width="484" height="100" rx="8" fill="#040d09" stroke="rgba(212,175,55,0.28)" stroke-width="1" />
+        <text x="552" y="422" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="11">AGENDA TAHUNAN (2023–2026)</text>
+        <text x="552" y="448" fill="#f3f7f4" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Imtihan · Maulid Nabi SAW · Pentas Seni</text>
+        <text x="552" y="472" fill="#9eb5a8" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Apresiasi Santri Berprestasi &amp; Pelepasan Kelas 6</text>
+
+        <!-- Dashed upward support lines -->
+        <line x1="266" y1="392" x2="266" y2="364" stroke="rgba(16,185,129,0.5)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#ah-arrow-em)" />
+        <line x1="774" y1="392" x2="774" y2="364" stroke="rgba(212,175,55,0.5)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#ah-arrow)" />
+      </svg>
+    </div>
+
+    <section class="ledger">
+      <div>
+        <strong>TITIK FOKUS 01</strong>
+        Munaqosah menjadi gerbang evaluasi resmi bacaan Al-Qur'an dari Iqra 1–6 hingga Juz 21+.
+      </div>
+      <div>
+        <strong>TITIK FOKUS 02</strong>
+        Kafilah FASI XIII 2027 membina mental dakwah santri dengan tema “Sholat di Awal Waktu”.
+      </div>
+      <div>
+        <strong>FONDASI KOMUNITAS</strong>
+        Seluruh jenjang ditopang oleh Pengajian Gabungan Gappuci, DKM, dan Komite Madrasah Kp. Ciaren.
+      </div>
+    </section>
+  </main>
+</body>
+</html>

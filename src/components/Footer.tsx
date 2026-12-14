@@ -58,6 +58,11 @@ export function Footer() {
                 {locale === "id" ? "Slide Presentasi 16:9 ↗" : "16:9 Presentation Deck ↗"}
               </a>
             </li>
+            <li>
+              <a href="/curriculum-diagram.html" className="text-emerald-300 hover:text-emerald-200 transition">
+                {locale === "id" ? "Diagram Kurikulum SVG ↗" : "Curriculum SVG Diagram ↗"}
+              </a>
+            </li>
           </ul>
         </div>
 

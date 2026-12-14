@@ -13,6 +13,7 @@
   --emerald-bright: #34d399;
   --text-primary: #f3f7f4;
   --text-muted: #9eb5a8;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @theme inline {
@@ -56,18 +57,25 @@ body {
 }
 
 .glass-card-hover {
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.35s ease,
-    box-shadow 0.35s ease;
+  transition: transform 220ms var(--ease-out),
+    border-color 200ms ease,
+    box-shadow 220ms var(--ease-out);
 }
 
 .glass-card-hover:hover {
-  transform: translateY(-4px);
+  transform: translateY(-3px);
   border-color: rgba(245, 208, 97, 0.42);
   box-shadow:
     0 24px 60px -12px rgba(16, 185, 129, 0.18),
     0 0 28px -6px rgba(212, 175, 55, 0.2),
     inset 0 1px 0 0 rgba(245, 208, 97, 0.25);
+}
+
+/* Tactile press feedback (Emil Kowalski design-eng) */
+button:active,
+a[class*="rounded-2xl"]:active,
+a[class*="rounded-xl"]:active {
+  transform: scale(0.97);
 }
 
 .gold-gradient-text {
