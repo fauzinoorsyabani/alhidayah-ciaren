@@ -53,6 +53,11 @@ export function Footer() {
                 {locale === "id" ? "Hadits & Hikmah Islami" : "Hadith & Islamic Wisdom"}
               </Link>
             </li>
+            <li>
+              <a href="/presentation.html" className="text-amber-300 hover:text-amber-200 transition">
+                {locale === "id" ? "Slide Presentasi 16:9 ↗" : "16:9 Presentation Deck ↗"}
+              </a>
+            </li>
           </ul>
         </div>
 
